@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Our World, a novel by Milo Lemberger</title>
+<meta name="description" content="Charlie is a mess. The next day, everything is perfect. Just too perfect. Our World, a novel by Milo Lemberger.">
+<!-- On release day, delete the next line so Google can find the site. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#030817">
+<meta property="og:title" content="Our World, a novel by Milo Lemberger">
+<meta property="og:description" content="You always come back.">
+<meta property="og:type" content="book">
+<meta property="og:image" content="https://ggps4.github.io/our-world/cover.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23030817'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23f3d9a0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#author">Skip the animation</a>
+<canvas aria-hidden="true"></canvas>
+<main>
+<section class="fly">
+  <div class="gate"><h1><span>Our</span> <span>World</span></h1><div class="foot"><div class="cta" data-order></div><p>Milo Lemberger</p></div></div>
+  <div class="beats"><div class="beat big"><h2>You always come back</h2></div>
+<div class="beat "><p>Charlie is a mess. He dropped out of college. He doesn’t talk to his parents. The only good thing he has is his girlfriend, Lindsey. So when she decides to leave him, his life crumbles.</p></div>
+<div class="beat big"><p>The next day, everything is perfect.</p></div>
+<div class="beat "><p>Lindsey loves him. Their relationship is better than ever. For the first time in his life, Charlie has everything he wants.</p></div>
+<div class="beat big"><p>But things are just <em>too</em> perfect.</p></div>
+<div class="beat "><p>Memories don’t add up. Familiar objects aren’t where they should be. The people around him seem to know things they shouldn’t—and forget things they shouldn’t.</p></div>
+<div class="beat "><p>As Charlie searches for answers, the cracks in his perfect life begin to spread. And the closer he gets to the truth, the harder it becomes to tell whether something is wrong with his world…</p></div>
+<div class="beat big"><p><em>or with him.</em></p></div>
+</div>
+</section>
+<section class="author" id="author" aria-labelledby="author-title">
+  <div data-photo></div>
+  <div><h2 id="author-title">About the author</h2><p data-bio></p></div>
+</section>
+<section class="word" aria-labelledby="word-title" hidden><h2 id="word-title">What readers say</h2><ul data-reviews></ul></section>
+<section class="join" aria-label="Reviews and email list">
+  <form data-done="Thank you. Your review was sent to Milo.">
+    <h2>Leave a review</h2>
+    <p>Reviews go to Milo first, and he may post yours on this page.</p>
+    <input type="hidden" name="type" value="Review">
+    <label>Your name <input name="name" autocomplete="name" maxlength="80" required></label>
+    <label>Your review <textarea name="review" maxlength="2000" required></textarea></label>
+    <input class="trap" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button>Send review</button><p class="status" role="status"></p>
+  </form>
+  <form data-done="Thank you. Your email was sent to Milo.">
+    <h2>Join the email list</h2>
+    <p>Leave your email and Milo can write to you about his books.</p>
+    <input type="hidden" name="type" value="Email list">
+    <label>Your email <input type="email" name="email" autocomplete="email" maxlength="200" required></label>
+    <input class="trap" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button>Join the list</button><p class="status" role="status"></p>
+  </form>
+</section>
+</main>
+<footer>
+  <img class="cover" src="cover.jpg" width="942" height="1452" alt="Cover of Our World: a moon and jagged red, gold and blue clouds over an endless floor of calendar pages running to a sunset.">
+  <div class="cta" data-order></div>
+  <ul data-socials aria-label="Social media"></ul>
+  <p data-contact>Contact Milo: <span data-email></span></p>
+</footer>
+<script src="content.js"></script>
+<script src="main.js"></script>
+<script src="scene.js"></script>
+</body>
+</html>
